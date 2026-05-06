@@ -22,7 +22,7 @@ object nave {
         return self.pasajeroDeMayorVitalidad().vitalidad() <= self.pasajeroDeMenorVitalidad().vitalidad()
     }
 
-    method pasajerosDeMenorVitalidad() {
+    method pasajeroDeMenorVitalidad() {
       return pasajeros.min({pasajero => pasajero.vitalidad()})
     }
 
